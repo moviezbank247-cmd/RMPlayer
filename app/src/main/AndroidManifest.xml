@@ -5,7 +5,7 @@
     <application
         android:allowBackup="false"
         android:label="RM Player"
-        android:theme="@style/AppTheme"
+        android:theme="@style/AppSplashTheme" android:icon="@mipmap/ic_launcher"
         android:usesCleartextTraffic="false">
         <activity
             android:name=".MainActivity"

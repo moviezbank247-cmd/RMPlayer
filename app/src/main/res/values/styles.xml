@@ -1,9 +1,18 @@
 <resources>
     <style name="AppTheme" parent="Theme.Material3.DayNight.NoActionBar">
-        <item name="colorPrimary">#C8F169</item>
-        <item name="colorOnPrimary">#17200A</item>
-        <item name="android:statusBarColor">#10140D</item>
-        <item name="android:navigationBarColor">#10140D</item>
+        <item name="colorPrimary">@color/rm_primary</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">@color/rm_accent</item>
+        <item name="colorOnSecondary">#090B1A</item>
+        <item name="android:statusBarColor">@color/rm_background</item>
+        <item name="android:navigationBarColor">@color/rm_background</item>
         <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">@color/rm_background</item>
+    </style>
+
+    <style name="AppSplashTheme" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/rm_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_rm_logo</item>
+        <item name="postSplashScreenTheme">@style/AppTheme</item>
     </style>
 </resources>

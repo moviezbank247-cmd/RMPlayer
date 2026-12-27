@@ -1,0 +1,8 @@
+<resources>
+    <color name="rm_background">#090B1A</color>
+    <color name="rm_surface">#14172B</color>
+    <color name="rm_primary">#8B5CF6</color>
+    <color name="rm_accent">#22D3EE</color>
+    <color name="rm_text">#F8FAFC</color>
+    <color name="rm_muted">#94A3B8</color>
+</resources>
